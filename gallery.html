@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gallery - Christian Yohannes Lobo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="shortcut icon" href="images/foto2.jpg" type="image/x-icon">
+
+</head>
+<body>
+
+    <main class="gallery-main">
+        <header class="section-header">
+            <p class="category-label">Visual Journey</p>
+            <h1>Gallery</h1>
+            <div class="divider"></div> 
+        </header>
+        
+        <section class="gallery-container">
+            <figure>
+                <img src="images/foto1.jpg" alt="Mt Empung" class="gallery-img">
+                <figcaption>
+                    <strong>Mt Empung</strong>
+                    <p>Berada di ketinggian 1.340 MDPL, puncak ini menawarkan panorama Kota Tomohon yang menawan. Tempat terbaik untuk menikmati sejuknya udara pegunungan dan hamparan awan Sulawesi Utara yang menenangkan jiwa. </p>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/foto2.jpg" alt="Pulau Sara" class="gallery-img">
+                <figcaption>
+                    <strong>Pulau Sara</strong>
+                    <p>Permata tersembunyi di Kepulauan Talaud dengan pasir putih halus dan air laut yang sangat jernih. Definisi nyata dari surga tropis di perbatasan utara Indonesia.</p>
+                </figcaption>
+            </figure>
+
+            <figure>
+                <img src="images/foto3.jpg" alt="Dermaga PLTU, Talaud Island" class="gallery-img">
+                <figcaption>
+                    <strong>Dermaga PLTU</strong>
+                    <p>Spot favorit untuk menikmati senja di Kepulauan Talaud. Perpaduan struktur dermaga dan langit jingga keemasan menciptakan suasana dramatis yang sempurna untuk menutup hari.</p>
+                </figcaption>
+            </figure>
+        </section>
+    </main>
+
+    <div id="galleryModal" class="modal">
+        <span class="close-modal">&times;</span>
+        <div class="modal-container">
+             <img id="imgFull" class="modal-content" src="">
+             <div id="caption"></div>
+        </div>
+    </div>
+
+    <footer>
+        <nav>
+            <a href="index.html">HOME</a>
+            <a href="gallery.html" class="active">GALLERY</a>
+            <a href="blog.html">BLOG</a>
+            <a href="contact.html">CONTACT</a>
+        </nav>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
